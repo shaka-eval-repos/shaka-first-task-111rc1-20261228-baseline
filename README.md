@@ -4,4 +4,6 @@ Disposable public fixture for live acceptance checks on
 [shakacode/shaka#277](https://github.com/shakacode/shaka/issues/277). Synthetic content only;
 safe to delete.
 
-`bin/greet NAME` prints a greeting. Run `bin/setup`, `bin/test`, and `bin/validate`.
+`bin/greet [--plain] [NAME]` greets NAME (default `world`). Use `--plain` to omit the final exclamation point.
+
+Run `bin/setup`, `bin/test`, and `bin/validate`.
